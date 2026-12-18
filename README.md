@@ -14,12 +14,12 @@ x install ucloud-cli
 
 ## Code insight
 
-Total: **50,950** lines of code across **842** files in the top 5 languages.
+Total: **50,951** lines of code across **842** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Go | 50,618 | 3,786 | 6,729 | 802 |
-| Yaml | 225 | 19 | 0 | 37 |
+| Yaml | 226 | 19 | 0 | 37 |
 | Sh | 63 | 14 | 12 | 1 |
 | RPMSpecfile | 15 | 3 | 5 | 1 |
 | Makefile | 14 | 0 | 4 | 1 |
@@ -41,40 +41,40 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v0.3.10` (2026-07-22)
-- **Last commit**: 2026-07-22
+- **Latest**: `v0.3.11` (2026-12-17)
+- **Last commit**: 2026-12-18
 - **Assets in release**: 7
 
 ## Popularity
 
-- **Stars**: 106 · **Forks**: 68 · **Open issues**: 9 · **Contributors**: 21
+- **Stars**: 106 · **Forks**: 69 · **Open issues**: 9 · **Contributors**: 21
 
 ## Totals (cumulative)
 
-- **Releases**: 61 · **Merged PRs**: 129 · **Open PRs**: 1 · **Closed issues**: 7 · **Open issues**: 2 · **Commits**: 509
+- **Releases**: 62 · **Merged PRs**: 132 · **Open PRs**: 2 · **Closed issues**: 7 · **Open issues**: 2 · **Commits**: 515
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-17 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-17 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-19 | 7 | 42 | 1 | 1 | 0 | 162 |
-| 360d | 2025-12-21 | 10 | 48 | 1 | 1 | 1 | 229 |
-| last720d | 2024-12-26 | 10 | 50 | 1 | 1 | 1 | 288 |
+| 30d | 2026-11-18 | 1 | 3 | 1 | 0 | 0 | 3 |
+| last60d | 2026-10-19 | 1 | 3 | 1 | 0 | 0 | 3 |
+| 90d | 2026-09-19 | 1 | 3 | 1 | 0 | 0 | 3 |
+| last180d | 2026-06-21 | 8 | 45 | 2 | 1 | 0 | 165 |
+| 360d | 2025-12-23 | 11 | 51 | 2 | 1 | 1 | 232 |
+| last720d | 2024-12-28 | 11 | 53 | 2 | 1 | 1 | 294 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [ucloud-cli_0.3.10_checksums.txt](https://github.com/ucloud/ucloud-cli/releases/download/v0.3.10/ucloud-cli_0.3.10_checksums.txt) | 540 B | `other` |
-| [ucloud-darwin_amd64.zip](https://github.com/ucloud/ucloud-cli/releases/download/v0.3.10/ucloud-darwin_amd64.zip) | 6.7 MiB | `native/darwin/x64` |
-| [ucloud-darwin_arm64.zip](https://github.com/ucloud/ucloud-cli/releases/download/v0.3.10/ucloud-darwin_arm64.zip) | 6.4 MiB | `native/darwin/arm64` |
-| [ucloud-linux_amd64.zip](https://github.com/ucloud/ucloud-cli/releases/download/v0.3.10/ucloud-linux_amd64.zip) | 6.6 MiB | `native/linux/x64` |
-| [ucloud-linux_arm64.zip](https://github.com/ucloud/ucloud-cli/releases/download/v0.3.10/ucloud-linux_arm64.zip) | 6.0 MiB | `native/linux/arm64` |
-| [ucloud-windows_amd64.zip](https://github.com/ucloud/ucloud-cli/releases/download/v0.3.10/ucloud-windows_amd64.zip) | 6.8 MiB | `native/win/x64` |
-| [ucloud-windows_arm64.zip](https://github.com/ucloud/ucloud-cli/releases/download/v0.3.10/ucloud-windows_arm64.zip) | 6.1 MiB | `native/win/arm64` |
+| [ucloud-cli_0.3.11_checksums.txt](https://github.com/ucloud/ucloud-cli/releases/download/v0.3.11/ucloud-cli_0.3.11_checksums.txt) | 540 B | `other` |
+| [ucloud-darwin_amd64.zip](https://github.com/ucloud/ucloud-cli/releases/download/v0.3.11/ucloud-darwin_amd64.zip) | 6.8 MiB | `native/darwin/x64` |
+| [ucloud-darwin_arm64.zip](https://github.com/ucloud/ucloud-cli/releases/download/v0.3.11/ucloud-darwin_arm64.zip) | 6.4 MiB | `native/darwin/arm64` |
+| [ucloud-linux_amd64.zip](https://github.com/ucloud/ucloud-cli/releases/download/v0.3.11/ucloud-linux_amd64.zip) | 6.6 MiB | `native/linux/x64` |
+| [ucloud-linux_arm64.zip](https://github.com/ucloud/ucloud-cli/releases/download/v0.3.11/ucloud-linux_arm64.zip) | 6.0 MiB | `native/linux/arm64` |
+| [ucloud-windows_amd64.zip](https://github.com/ucloud/ucloud-cli/releases/download/v0.3.11/ucloud-windows_amd64.zip) | 6.8 MiB | `native/win/x64` |
+| [ucloud-windows_arm64.zip](https://github.com/ucloud/ucloud-cli/releases/download/v0.3.11/ucloud-windows_arm64.zip) | 6.1 MiB | `native/win/arm64` |
 
 ## Improve this data
 
@@ -85,4 +85,4 @@ Install metadata for ucloud-cli lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T12:25:33Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:03:48Z._
