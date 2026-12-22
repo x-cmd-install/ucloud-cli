@@ -41,7 +41,7 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v0.3.11` (2026-12-17)
+- **Latest**: `v0.3.12` (2026-12-21)
 - **Last commit**: 2026-12-18
 - **Assets in release**: 7
 
@@ -51,30 +51,30 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 62 · **Merged PRs**: 132 · **Open PRs**: 2 · **Closed issues**: 7 · **Open issues**: 2 · **Commits**: 515
+- **Releases**: 63 · **Merged PRs**: 132 · **Open PRs**: 2 · **Closed issues**: 7 · **Open issues**: 2 · **Commits**: 515
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 1 | 3 | 1 | 0 | 0 | 3 |
-| last60d | 2026-10-22 | 1 | 3 | 1 | 0 | 0 | 3 |
-| 90d | 2026-09-22 | 1 | 3 | 1 | 0 | 0 | 3 |
-| last180d | 2026-06-24 | 8 | 45 | 2 | 1 | 0 | 140 |
-| 360d | 2025-12-26 | 11 | 51 | 2 | 1 | 1 | 232 |
-| last720d | 2024-12-31 | 11 | 53 | 2 | 1 | 1 | 294 |
+| 30d | 2026-11-22 | 2 | 3 | 1 | 0 | 0 | 3 |
+| last60d | 2026-10-23 | 2 | 3 | 1 | 0 | 0 | 3 |
+| 90d | 2026-09-23 | 2 | 3 | 1 | 0 | 0 | 3 |
+| last180d | 2026-06-25 | 9 | 45 | 2 | 1 | 0 | 140 |
+| 360d | 2025-12-27 | 12 | 51 | 2 | 1 | 1 | 232 |
+| last720d | 2025-01-01 | 12 | 53 | 2 | 1 | 1 | 294 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [ucloud-cli_0.3.11_checksums.txt](https://github.com/ucloud/ucloud-cli/releases/download/v0.3.11/ucloud-cli_0.3.11_checksums.txt) | 540 B | `other` |
-| [ucloud-darwin_amd64.zip](https://github.com/ucloud/ucloud-cli/releases/download/v0.3.11/ucloud-darwin_amd64.zip) | 6.8 MiB | `native/darwin/x64` |
-| [ucloud-darwin_arm64.zip](https://github.com/ucloud/ucloud-cli/releases/download/v0.3.11/ucloud-darwin_arm64.zip) | 6.4 MiB | `native/darwin/arm64` |
-| [ucloud-linux_amd64.zip](https://github.com/ucloud/ucloud-cli/releases/download/v0.3.11/ucloud-linux_amd64.zip) | 6.6 MiB | `native/linux/x64` |
-| [ucloud-linux_arm64.zip](https://github.com/ucloud/ucloud-cli/releases/download/v0.3.11/ucloud-linux_arm64.zip) | 6.0 MiB | `native/linux/arm64` |
-| [ucloud-windows_amd64.zip](https://github.com/ucloud/ucloud-cli/releases/download/v0.3.11/ucloud-windows_amd64.zip) | 6.8 MiB | `native/win/x64` |
-| [ucloud-windows_arm64.zip](https://github.com/ucloud/ucloud-cli/releases/download/v0.3.11/ucloud-windows_arm64.zip) | 6.1 MiB | `native/win/arm64` |
+| [ucloud-cli_0.3.12_checksums.txt](https://github.com/ucloud/ucloud-cli/releases/download/v0.3.12/ucloud-cli_0.3.12_checksums.txt) | 540 B | `other` |
+| [ucloud-darwin_amd64.zip](https://github.com/ucloud/ucloud-cli/releases/download/v0.3.12/ucloud-darwin_amd64.zip) | 6.8 MiB | `native/darwin/x64` |
+| [ucloud-darwin_arm64.zip](https://github.com/ucloud/ucloud-cli/releases/download/v0.3.12/ucloud-darwin_arm64.zip) | 6.4 MiB | `native/darwin/arm64` |
+| [ucloud-linux_amd64.zip](https://github.com/ucloud/ucloud-cli/releases/download/v0.3.12/ucloud-linux_amd64.zip) | 6.6 MiB | `native/linux/x64` |
+| [ucloud-linux_arm64.zip](https://github.com/ucloud/ucloud-cli/releases/download/v0.3.12/ucloud-linux_arm64.zip) | 6.0 MiB | `native/linux/arm64` |
+| [ucloud-windows_amd64.zip](https://github.com/ucloud/ucloud-cli/releases/download/v0.3.12/ucloud-windows_amd64.zip) | 6.8 MiB | `native/win/x64` |
+| [ucloud-windows_arm64.zip](https://github.com/ucloud/ucloud-cli/releases/download/v0.3.12/ucloud-windows_arm64.zip) | 6.1 MiB | `native/win/arm64` |
 
 ## Improve this data
 
@@ -85,4 +85,4 @@ Install metadata for ucloud-cli lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T05:18:01Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T06:33:16Z._
