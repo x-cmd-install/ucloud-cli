@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 540,
       "digest": "sha256:e3359e602a07b69b7a5d3a021bc9d12e10db8152cdc57d759df5cea8ece4f32c",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-21T22:29:31Z",
       "updated_at": "2026-12-21T22:29:31Z",
       "browser_download_url": "https://github.com/ucloud/ucloud-cli/releases/download/v0.3.12/ucloud-cli_0.3.12_checksums.txt"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 6679511,
       "digest": "sha256:93274ffe38a4a8a2964f541d45dae864574351d0183c89c309f2eb3493f51744",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-21T22:29:30Z",
       "updated_at": "2026-12-21T22:29:31Z",
       "browser_download_url": "https://github.com/ucloud/ucloud-cli/releases/download/v0.3.12/ucloud-darwin_arm64.zip"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 6898063,
       "digest": "sha256:002d069c405a812b79910e53f554e25daea4cf1389e88d30e54ac714be9bc942",
-      "download_count": 3,
+      "download_count": 5,
       "created_at": "2026-12-21T22:29:28Z",
       "updated_at": "2026-12-21T22:29:29Z",
       "browser_download_url": "https://github.com/ucloud/ucloud-cli/releases/download/v0.3.12/ucloud-linux_amd64.zip"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 6293531,
       "digest": "sha256:003391ee86278469c66e0349debea510bae41bca466fefc1e860138379cf74e5",
-      "download_count": 1,
+      "download_count": 4,
       "created_at": "2026-12-21T22:29:30Z",
       "updated_at": "2026-12-21T22:29:31Z",
       "browser_download_url": "https://github.com/ucloud/ucloud-cli/releases/download/v0.3.12/ucloud-linux_arm64.zip"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 6397699,
       "digest": "sha256:eef0341271a1f296bf28dec0c9cf0ac3506f5ca6771556fa6bfd4eb1bc3c9232",
-      "download_count": 1,
+      "download_count": 3,
       "created_at": "2026-12-21T22:29:28Z",
       "updated_at": "2026-12-21T22:29:30Z",
       "browser_download_url": "https://github.com/ucloud/ucloud-cli/releases/download/v0.3.12/ucloud-windows_arm64.zip"
