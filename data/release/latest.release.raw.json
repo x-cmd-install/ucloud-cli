@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 7090420,
       "digest": "sha256:d785d05d91483c353b92c1d395575edc9ba334ea97f1d739cc8e643dcef677d9",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-21T22:29:28Z",
       "updated_at": "2026-12-21T22:29:30Z",
       "browser_download_url": "https://github.com/ucloud/ucloud-cli/releases/download/v0.3.12/ucloud-darwin_amd64.zip"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 6898063,
       "digest": "sha256:002d069c405a812b79910e53f554e25daea4cf1389e88d30e54ac714be9bc942",
-      "download_count": 5,
+      "download_count": 7,
       "created_at": "2026-12-21T22:29:28Z",
       "updated_at": "2026-12-21T22:29:29Z",
       "browser_download_url": "https://github.com/ucloud/ucloud-cli/releases/download/v0.3.12/ucloud-linux_amd64.zip"
