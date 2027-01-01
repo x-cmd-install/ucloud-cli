@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 2 | 3 | 1 | 0 | 0 | 3 |
-| last60d | 2026-11-01 | 2 | 3 | 1 | 0 | 0 | 3 |
-| 90d | 2026-10-02 | 2 | 3 | 1 | 0 | 0 | 3 |
-| last180d | 2026-07-04 | 9 | 45 | 2 | 1 | 0 | 122 |
-| 360d | 2026-01-05 | 12 | 51 | 2 | 1 | 1 | 232 |
-| last720d | 2025-01-10 | 12 | 53 | 2 | 1 | 1 | 294 |
+| 30d | 2026-12-02 | 2 | 3 | 1 | 0 | 0 | 3 |
+| last60d | 2026-11-02 | 2 | 3 | 1 | 0 | 0 | 3 |
+| 90d | 2026-10-03 | 2 | 3 | 1 | 0 | 0 | 3 |
+| last180d | 2026-07-05 | 9 | 45 | 2 | 1 | 0 | 122 |
+| 360d | 2026-01-06 | 12 | 51 | 2 | 1 | 1 | 232 |
+| last720d | 2025-01-11 | 12 | 53 | 2 | 1 | 1 | 294 |
 
 ## Release assets
 
@@ -85,4 +85,4 @@ Install metadata for ucloud-cli lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T06:01:48Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T06:34:20Z._
